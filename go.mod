@@ -1,8 +1,6 @@
 module github.com/mholt/archiver/v4
 
-go 1.22.2
-
-toolchain go1.23.2
+go 1.25.0
 
 require (
 	github.com/andybalholm/brotli v1.1.1
@@ -19,7 +17,7 @@ require (
 	github.com/bodgit/sevenzip v1.6.0
 	github.com/pierrec/lz4/v4 v4.1.21
 	github.com/sorairolake/lzip-go v0.3.5
-	golang.org/x/text v0.20.0
+	golang.org/x/text v0.39.0
 )
 
 require (
